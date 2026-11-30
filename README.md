@@ -253,6 +253,7 @@ Inspired by [Awesome Deep Learning](https://github.com/ChristosChristofidis/awes
 -   [UC Berkeley Social Networks Study (UCNets)](https://www.icpsr.umich.edu/web/ICPSR/studies/36975) - Ego-centric data (personal networks) from a five-year panel study.
 -   [UCI Network Data Repository](http://networkdata.ics.uci.edu/).
 -   [UCINET Datasets](https://sites.google.com/site/ucinetsoftware/datasets) - Network data in UCINET format.
+-   [Upper Midwest Food Supply Network](https://github.com/lodge-data/upper-midwest-food-supply-network) - 343K-node graph linking food facilities, operators, inspections, recalls, contracts and weather events, in CSV and RDF.
 
 ## Journals
 
