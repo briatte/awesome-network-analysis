@@ -599,6 +599,7 @@ Inspired by [Awesome Deep Learning](https://github.com/ChristosChristofidis/awes
 -   [GENSI](http://www.tobiasstark.nl/GENSI/GENSI.htm) - JavaScript graphical tool to collect ego-centered network data ([paper](https://doi.org/10.1016/j.socnet.2016.07.007)).
 -   [Gephi Lite](https://github.com/gephi/gephi-lite) - Web-based, lighter version of Gephi.
 -   [GoJS](https://gojs.net/) - Visualization library to draw diagrams and several types of network layouts.
+-   [gpu-graph](https://github.com/lodge-data/gpu-graph) - WebGL renderer on deck.gl that streams million-node graphs by importance rank, with a multilevel force layout precomputed in Node.
 -   [Graphology](https://graphology.github.io/) - Specification and reference implementation for a robust and multipurpose JavaScript `Graph` object.
 -   [greuler](https://mauriciopoppe.github.io/greuler/) - Visualization library to build and manipulate graphs through a simple API. Powered by d3.js and [WebCola](https://ialab.it.monash.edu/webcola/).
 -   [jLouvain](https://github.com/upphiminn/jLouvain) - Louvain community detection for Javascript ([example](http://bl.ocks.org/emeeks/125db75c9b55ddcbdeb5)).
