@@ -249,6 +249,7 @@ Inspired by [Awesome Deep Learning](https://github.com/ChristosChristofidis/awes
 -   [SocioPatterns Datasets](http://www.sociopatterns.org/datasets/) - Network data obtained through the [SocioPatterns](http://www.sociopatterns.org/) sensing platform.
 -   [Stanford Large Network Dataset Collection](https://snap.stanford.edu/data/index.html).
 -   [State Networks](https://ippsr.msu.edu/public-policy/state-networks) - US state-to-state relational variables, including borders, travel, trade and more.
+-   [STRING-db Protein Interactions MCP](https://github.com/theluckystrike/string-db-protein-interactions-mcp) - Open-source Model Context Protocol interface to the STRING protein-protein interaction network database for querying interaction partners, functional enrichment, and protein networks with zero API keys.
 -   [tnet Datasets](https://toreopsahl.com/datasets/) - Weighted network data.
 -   [UC Berkeley Social Networks Study (UCNets)](https://www.icpsr.umich.edu/web/ICPSR/studies/36975) - Ego-centric data (personal networks) from a five-year panel study.
 -   [UCI Network Data Repository](http://networkdata.ics.uci.edu/).
