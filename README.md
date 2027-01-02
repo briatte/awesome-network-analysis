@@ -249,6 +249,7 @@ Inspired by [Awesome Deep Learning](https://github.com/ChristosChristofidis/awes
 -   [SocioPatterns Datasets](http://www.sociopatterns.org/datasets/) - Network data obtained through the [SocioPatterns](http://www.sociopatterns.org/) sensing platform.
 -   [Stanford Large Network Dataset Collection](https://snap.stanford.edu/data/index.html).
 -   [State Networks](https://ippsr.msu.edu/public-policy/state-networks) - US state-to-state relational variables, including borders, travel, trade and more.
+-   [Sumlator Open Web Intelligence Datasets](https://github.com/sumlator/sumlator-open-datasets) - 48 CC BY 4.0 Parquet and CSV datasets ([Zenodo Concept DOI](https://doi.org/10.5281/zenodo.25889301), [13-page Data Descriptor PDF](https://zenodo.org/records/25894276)) covering 19.5M+ multi-source website rankings, 9.0M+ deep-crawled web tech stacks, DNS/MX/SPF/DMARC/TLS/ASN infrastructure, and 126.1M-domain Common Crawl backlink graph metrics.
 -   [tnet Datasets](https://toreopsahl.com/datasets/) - Weighted network data.
 -   [UC Berkeley Social Networks Study (UCNets)](https://www.icpsr.umich.edu/web/ICPSR/studies/36975) - Ego-centric data (personal networks) from a five-year panel study.
 -   [UCI Network Data Repository](http://networkdata.ics.uci.edu/).
@@ -1035,8 +1036,9 @@ Alden S. Klovdahl,
 [Beth Duckles](https://github.com/bduckles), 
 [Lei Cao](https://github.com/cllei12), 
 [Simon Delarue](https://www.simondelarue.com/), 
-[Christian Schulz](https://schulzchristian.github.io/) and
-[Sebastian Röder](https://github.com/livus) - 
+[Christian Schulz](https://schulzchristian.github.io/),
+[Sebastian Röder](https://github.com/livus) and
+[Sumlator](https://github.com/sumlator) - 
 have waived all copyright and related or neighboring rights to this work.
 
 Thanks to [Robert J. Ackland](https://github.com/rjackland), 
